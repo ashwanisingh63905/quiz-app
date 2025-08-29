@@ -1,0 +1,128 @@
+/* === Base Styling === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ece9e6, #ffffff); /* Soft background */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* === Quiz Container === */
+.quiz-container {
+  background: rgba(255, 255, 255, 0.25); /* Glass effect */
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 520px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+
+/* === Progress and Timer === */
+#progress, #timer {
+  font-weight: 500;
+  margin: 8px 0;
+  color: #555;
+}
+
+#timer {
+  font-weight: 600;
+  color: #9b59b6;
+  text-align: right;
+}
+
+/* === Question === */
+#question {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px 0;
+  color: #2c3e50;
+}
+
+/* === Options === */
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.option-label:hover {
+  transform: scale(1.01);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* === Radio Buttons === */
+input[type="radio"] {
+  margin-right: 10px;
+  accent-color: #007bff;     /* Makes the circle fill blue */
+  width: 18px;
+  height: 18px;
+  transform: scale(1.2);
+  flex-shrink: 0;
+}
+
+/* === Restart Button === */
+.restart-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin-top: 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.restart-btn:hover {
+  background-color: #0056b3;
+}
+
+/* === Chart Container (optional if used) === */
+#chartContainer {
+  margin-top: 30px;
+  max-width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* === Radio Buttons === */
+ .option-label input[type="radio"] {
+  appearance: auto;         /* Use browser default for radio */
+  -webkit-appearance: radio;
+  accent-color: #4caf50;    /* Color of the filled dot when selected */
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+  transform: scale(1.2);
+  flex-shrink: 0;
+}
+
+.option-label input[type="radio"]:checked + label {
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+
